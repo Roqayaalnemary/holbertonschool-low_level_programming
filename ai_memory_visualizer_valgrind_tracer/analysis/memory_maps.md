@@ -303,3 +303,11 @@ These programs demonstrate the differences between Stack and Heap memory.
 - **Memory lifetime:** A pointer may become dangling after its memory is freed. Accessing freed memory or dereferencing NULL causes undefined behavior.
 
 Reviewing the AI explanations helped identify misleading descriptions and replace them with accurate explanations based on the actual program behavior.
+
+Memory ownership:
+The main function receives the pointers alice and bob from person_new().
+Each Person structure and each name is allocated separately.
+Therefore, each allocation must be freed separately.
+For Bob, both the name and the structure are freed.
+For Alice, only the structure is freed, so the name allocation remains
+unfreed and causes a memory leak.
