@@ -11,3 +11,8 @@ of nodes.
 ## Task 1: List length
 
 The list_len function counts and returns the number of nodes in a linked list.
+
+## Task 2: Add node
+
+The add_node function creates a new node and adds it
+at the beginning of a singly linked list.
