@@ -21,3 +21,8 @@ at the beginning of a singly linked list.
 
 The add_node_end function creates a new node and adds it
 at the end of a singly linked list.
+
+## Task 4: Free list
+
+The free_list function frees the memory allocated
+for each node and its string in a singly linked list.
