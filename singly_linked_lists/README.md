@@ -16,3 +16,8 @@ The list_len function counts and returns the number of nodes in a linked list.
 
 The add_node function creates a new node and adds it
 at the beginning of a singly linked list.
+
+## Task 3: Add node at the end
+
+The add_node_end function creates a new node and adds it
+at the end of a singly linked list.
