@@ -44,3 +44,15 @@ Function: `hash_table_set`
 - Handles collisions using linked lists.
 - Inserts new nodes at the beginning of the list.
 - Returns 1 on success and 0 on failure.
+
+## 4. Retrieve a value
+
+Function: `hash_table_get`
+
+- Retrieves the value associated with a given key.
+- Uses key_index to locate the correct array index.
+- Searches the linked list at that index.
+- Returns the value if the key is found.
+- Returns NULL if the key does not exist.
+
+

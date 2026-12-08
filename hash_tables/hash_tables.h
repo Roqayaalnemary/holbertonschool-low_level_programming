@@ -1,3 +1,4 @@
+
 #ifndef HASH_TABLES_H
 #define HASH_TABLES_H
 
@@ -29,4 +30,8 @@ hash_table_t *hash_table_create(unsigned long int size);
 int hash_table_set(hash_table_t *ht, const char *key, const char *value);
 unsigned long int hash_djb2(const unsigned char *str);
 unsigned long int key_index(const unsigned char *key, unsigned long int size);
+char *hash_table_get(const hash_table_t *ht, const char *key);
+int update_value(hash_node_t *node, const char *value);
+
 #endif
+
