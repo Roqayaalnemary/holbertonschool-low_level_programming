@@ -53,3 +53,11 @@ Function: `insert_dnodeint_at_index`
 - Inserts a new node at a specified index.
 - Updates the previous and next pointers.
 - Returns NULL if insertion is not possible.
+
+## 8. Delete at index
+
+Function: `delete_dnodeint_at_index`
+
+- Deletes a node at a specified index.
+- Updates the previous and next pointers.
+- Returns 1 on success and -1 on failure.
