@@ -22,3 +22,11 @@ Function: `add_dnodeint_end`
 - Connects the new node to the previous tail.
 - Sets the new node's next pointer to NULL.
 - Returns the new node address, or NULL if allocation fails.
+
+## 4. Free list
+
+Function: `free_dlistint`
+
+- Frees every node in a doubly linked list.
+- Saves the next node before freeing the current node.
+- Handles an empty list safely.
