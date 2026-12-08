@@ -13,3 +13,12 @@ Function: `add_dnodeint`
 - Adds a new node at the beginning of the list.
 - Updates the previous and next pointers.
 - Returns the new node address, or NULL if allocation fails.
+
+## 3. Add node at the end
+
+Function: `add_dnodeint_end`
+
+- Adds a new node at the end of the list.
+- Connects the new node to the previous tail.
+- Sets the new node's next pointer to NULL.
+- Returns the new node address, or NULL if allocation fails.
