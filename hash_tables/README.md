@@ -25,3 +25,11 @@ Function: `hash_djb2`
 - Starts with a hash value of 5381.
 - Processes each character using hash * 33 + character.
 - Returns the calculated hash value.
+
+## 2. Key to index
+
+Function: `key_index`
+
+- Uses the djb2 hash function to hash a key.
+- Calculates the index using the hash value modulo the array size.
+- Returns the index where the key/value pair should be stored.
