@@ -38,3 +38,10 @@ Function: `get_dnodeint_at_index`
 - Returns the node at the requested index.
 - Index starts from 0.
 - Returns NULL if the node does not exist.
+
+## 6. Sum list
+
+Function: `sum_dlistint`
+
+- Returns the sum of all node values.
+- Returns 0 if the list is empty.
