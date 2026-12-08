@@ -16,3 +16,12 @@ Function: `hash_table_create`
 - Allocates memory for the hash table and its array.
 - Initializes all array elements to NULL.
 - Returns NULL if the size is 0 or allocation fails.
+
+## 1. djb2
+
+Function: `hash_djb2`
+
+- Implements the djb2 hashing algorithm.
+- Starts with a hash value of 5381.
+- Processes each character using hash * 33 + character.
+- Returns the calculated hash value.
