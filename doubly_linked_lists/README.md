@@ -30,3 +30,11 @@ Function: `free_dlistint`
 - Frees every node in a doubly linked list.
 - Saves the next node before freeing the current node.
 - Handles an empty list safely.
+
+## 5. Get node at index
+
+Function: `get_dnodeint_at_index`
+
+- Returns the node at the requested index.
+- Index starts from 0.
+- Returns NULL if the node does not exist.
