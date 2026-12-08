@@ -45,3 +45,11 @@ Function: `sum_dlistint`
 
 - Returns the sum of all node values.
 - Returns 0 if the list is empty.
+
+## 7. Insert at index
+
+Function: `insert_dnodeint_at_index`
+
+- Inserts a new node at a specified index.
+- Updates the previous and next pointers.
+- Returns NULL if insertion is not possible.
