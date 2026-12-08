@@ -33,3 +33,14 @@ Function: `key_index`
 - Uses the djb2 hash function to hash a key.
 - Calculates the index using the hash value modulo the array size.
 - Returns the index where the key/value pair should be stored.
+
+## 3. Add an element to the hash table
+
+Function: `hash_table_set`
+
+- Adds a new key/value pair to the hash table.
+- Updates the value if the key already exists.
+- Uses `strdup` to duplicate the key and value.
+- Handles collisions using linked lists.
+- Inserts new nodes at the beginning of the list.
+- Returns 1 on success and 0 on failure.
