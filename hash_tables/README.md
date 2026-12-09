@@ -55,4 +55,12 @@ Function: `hash_table_get`
 - Returns the value if the key is found.
 - Returns NULL if the key does not exist.
 
+## 5. Print a hash table
 
+Function: `hash_table_print`
+
+- Prints all key/value pairs in the hash table.
+- Traverses the array in order.
+- Traverses each linked list in order.
+- Prints the pairs using the required format.
+- Prints nothing if the hash table is NULL.

@@ -32,6 +32,6 @@ unsigned long int hash_djb2(const unsigned char *str);
 unsigned long int key_index(const unsigned char *key, unsigned long int size);
 char *hash_table_get(const hash_table_t *ht, const char *key);
 int update_value(hash_node_t *node, const char *value);
-
+void hash_table_print(const hash_table_t *ht);
 #endif
 
