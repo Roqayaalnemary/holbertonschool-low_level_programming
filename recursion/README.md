@@ -47,3 +47,12 @@ Function: `_sqrt_recursion`
 - Returns the natural square root of a number.
 - Returns -1 if the number has no natural square root.
 - Uses recursion to search for the square root.
+
+## 6. is_prime_number
+
+Function: `is_prime_number`
+
+- Returns 1 if the number is prime.
+- Returns 0 if the number is not prime.
+- Numbers less than or equal to 1 are not prime.
+- Uses recursion to check possible divisors.
