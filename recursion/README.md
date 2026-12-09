@@ -21,3 +21,12 @@ Function: `_strlen_recursion`
 - Returns the length of a string.
 - Uses recursion to count each character.
 - Returns 0 when it reaches the null character.
+
+## 3. factorial
+
+Function: `factorial`
+
+- Returns the factorial of a given number.
+- Returns -1 if the number is negative.
+- Returns 1 if the number is zero.
+- Uses recursion to calculate the factorial.
