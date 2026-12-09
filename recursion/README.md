@@ -39,3 +39,11 @@ Function: `_pow_recursion`
 - Returns -1 if y is negative.
 - Returns 1 if y is zero.
 - Uses recursion to calculate the power.
+
+## 5. _sqrt_recursion
+
+Function: `_sqrt_recursion`
+
+- Returns the natural square root of a number.
+- Returns -1 if the number has no natural square root.
+- Uses recursion to search for the square root.
