@@ -30,3 +30,12 @@ Function: `factorial`
 - Returns -1 if the number is negative.
 - Returns 1 if the number is zero.
 - Uses recursion to calculate the factorial.
+
+## 4. _pow_recursion
+
+Function: `_pow_recursion`
+
+- Returns x raised to the power of y.
+- Returns -1 if y is negative.
+- Returns 1 if y is zero.
+- Uses recursion to calculate the power.
