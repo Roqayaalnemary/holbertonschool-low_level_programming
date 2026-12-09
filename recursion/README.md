@@ -13,3 +13,11 @@ Function: `_print_rev_recursion`
 - Prints a string in reverse order.
 - Uses recursion to reach the end of the string.
 - Prints each character while returning from recursive calls.
+
+## 2. _strlen_recursion
+
+Function: `_strlen_recursion`
+
+- Returns the length of a string.
+- Uses recursion to count each character.
+- Returns 0 when it reaches the null character.
