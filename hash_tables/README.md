@@ -64,3 +64,13 @@ Function: `hash_table_print`
 - Traverses each linked list in order.
 - Prints the pairs using the required format.
 - Prints nothing if the hash table is NULL.
+
+## 6. Delete a hash table
+
+Function: `hash_table_delete`
+
+- Deletes all nodes in the hash table.
+- Frees each node's key and value.
+- Frees the hash table array.
+- Frees the hash table structure.
+- Does nothing if the hash table is NULL.
