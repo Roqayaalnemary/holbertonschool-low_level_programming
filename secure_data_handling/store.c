@@ -1,4 +1,3 @@
-
 #include <stdlib.h>
 #include <string.h>
 #include "store.h"
@@ -95,6 +94,9 @@ int store_delete(store_t *st, const char *id, session_t **out)
 {
 	node_t *cur, *prev;
 
+	if (out)
+		*out = NULL;
+
 	if (!st || !id)
 		return (0);
 
@@ -113,10 +115,10 @@ int store_delete(store_t *st, const char *id, session_t **out)
 
 			if (out)
 				*out = cur->sess;
+			else
+				session_destroy(cur->sess);
 
-			session_destroy(cur->sess);
 			free(cur);
-
 			return (1);
 		}
 
