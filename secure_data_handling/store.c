@@ -1,3 +1,4 @@
+
 #include <stdlib.h>
 #include <string.h>
 #include "store.h"
@@ -56,11 +57,11 @@ int store_add(store_t *st, session_t *s)
 }
 
 /**
- * store_get - finds a session by its ID
+ * store_get - retrieves a session by its ID
  * @st: pointer to the store
- * @id: session identifier
+ * @id: session ID
  *
- * Return: session pointer, or NULL if not found
+ * Return: session pointer if found, NULL otherwise
  */
 session_t *store_get(store_t *st, const char *id)
 {
@@ -83,10 +84,10 @@ session_t *store_get(store_t *st, const char *id)
 }
 
 /**
- * store_delete - deletes a session by ID
+ * store_delete - deletes a session by its ID
  * @st: pointer to the store
- * @id: session identifier
- * @out: optional pointer to return the deleted session
+ * @id: session ID
+ * @out: optional pointer to receive the deleted session
  *
  * Return: 1 if deleted, 0 if not found
  */
@@ -141,14 +142,20 @@ void store_destroy(store_t *st)
 		return;
 
 	cur = st->head;
+	st->head = NULL;
+
 	while (cur)
 	{
 		next = cur->next;
-		session_destroy(cur->sess);
+
+		if (cur->sess)
+			session_destroy(cur->sess);
+
+		cur->sess = NULL;
+		cur->next = NULL;
 		free(cur);
+
 		cur = next;
 	}
-
-	st->head = NULL;
 }
 
